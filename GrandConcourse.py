@@ -1,4 +1,4 @@
-warehouse = r"C:\Users\Milloy\Desktop"
+warehouse = r"~/Desktop"
 make_as_book = True
 answer_id = ''  # v
 column_id = ''  # v
@@ -26,7 +26,7 @@ if article_id != '':
 
     a = article(article_id, warehouse)
     print(a)
-if question_id != '':
+if question_id != '1929479288656237605':
     if not make_as_book:
         from zhihu.question import answers
 
@@ -55,5 +55,6 @@ if collection_id != '':
 # 这是脚本的启动入口，将目标id填入相应的位置，并把不需要的目标id设
 # 为空（''）点击运行即可启动运行脚本。脚本通过检测相应id是否为空，
 # 从而选择运行对应的模块，所以不需要的目标id一定要设置为空。
+
 
 
